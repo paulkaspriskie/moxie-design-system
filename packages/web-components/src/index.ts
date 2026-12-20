@@ -9,3 +9,12 @@ export type {
 export { MdsLoader } from './components/loader/loader';
 export { MdsSegment } from './components/segmented-control/segment';
 export { MdsSegmentedControl } from './components/segmented-control/segmented-control';
+export { MdsTable } from './components/table/table';
+export {
+  MdsTableBody,
+  MdsTableCell,
+  MdsTableHead,
+  MdsTableHeader,
+  MdsTableRow,
+} from './components/table/table-parts';
+export type { TableAlign } from './components/table/table-parts';

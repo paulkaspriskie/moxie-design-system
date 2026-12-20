@@ -24,3 +24,20 @@ export type {
   SegmentProps,
   SegmentedControlProps,
 } from './components/segmented-control/SegmentedControl';
+export {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from './components/table/Table';
+export type {
+  TableAlign,
+  TableBodyProps,
+  TableCellProps,
+  TableHeadProps,
+  TableHeaderProps,
+  TableProps,
+  TableRowProps,
+} from './components/table/Table';

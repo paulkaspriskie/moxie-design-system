@@ -1,0 +1,70 @@
+/*
+ * A data table. The block is a wrapper that scrolls sideways when the table
+ * is wider than its container; the native <table> sits inside it.
+ */
+.mds-table {
+  /* Display & Box Model */
+  overflow-x: auto;
+
+  &__table {
+    /* Display & Box Model */
+    width: 100%;
+    border-collapse: collapse;
+
+    /* Color */
+    color: var(--mds-color-text-primary);
+
+    /* Text */
+    font-family: var(--mds-font-family);
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  &__caption {
+    /* Display & Box Model */
+    padding-block-end: var(--mds-space-2);
+
+    /* Text */
+    font-size: var(--mds-font-size-md);
+    font-weight: 600;
+    text-align: start;
+  }
+
+  &__header,
+  &__cell {
+    /* Display & Box Model */
+    border-bottom: 1px solid var(--mds-color-border);
+    padding: var(--mds-space-2) var(--mds-space-4);
+
+    /* Text */
+    text-align: start;
+    vertical-align: top;
+  }
+
+  &__header {
+    /* Text */
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  &__head &__header {
+    /* Display & Box Model */
+    border-bottom-color: var(--mds-color-border-strong);
+
+    /* Color */
+    background: var(--mds-color-surface-subtle);
+  }
+
+  /* Right-aligned (in left-to-right text), for numbers. */
+  &__header--end,
+  &__cell--end {
+    /* Text */
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+  }
+
+  &--striped &__body &__row:nth-child(even) {
+    /* Color */
+    background: var(--mds-color-surface-subtle);
+  }
+}
