@@ -13,7 +13,7 @@ interface PercentBarArgs {
 }
 
 const meta: Meta<PercentBarArgs> = {
-  title: 'Components/PercentBar',
+  title: 'Components/Percent Bar',
   args: {
     segments: [
       { label: 'Complete', value: 60, color: '#24a148' },

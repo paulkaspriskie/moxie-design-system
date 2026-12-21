@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Segment, SegmentedControl } from './SegmentedControl';
 
 const meta = {
-  title: 'Components/SegmentedControl',
+  title: 'Components/Segmented Control',
   component: SegmentedControl,
   subcomponents: { Segment },
   args: {

@@ -9,7 +9,7 @@ interface SegmentedControlArgs {
 }
 
 const meta: Meta<SegmentedControlArgs> = {
-  title: 'Components/SegmentedControl',
+  title: 'Components/Segmented Control',
   component: 'mds-segmented-control',
   subcomponents: { Segment: 'mds-segment' },
   args: {

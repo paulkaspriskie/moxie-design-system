@@ -8,9 +8,9 @@ interface PercentBarArgs {
 }
 
 const meta: Meta<PercentBarArgs> = {
-  title: 'Components/PercentBar',
+  title: 'Components/Percent Bar',
   component: 'mds-percent-bar',
-  subcomponents: { PercentBarSegment: 'mds-percent-bar-segment' },
+  subcomponents: { 'Percent Bar Segment': 'mds-percent-bar-segment' },
   args: {
     height: 10,
     showLabels: false,

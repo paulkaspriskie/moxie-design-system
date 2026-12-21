@@ -23,9 +23,9 @@ const segments = [
 ];
 
 const meta = {
-  title: 'Components/PercentBar',
+  title: 'Components/Percent Bar',
   component: PercentBar,
-  subcomponents: { PercentBarSegment },
+  subcomponents: { 'Percent Bar Segment': PercentBarSegment },
   args: {
     height: 10,
     showLabels: false,

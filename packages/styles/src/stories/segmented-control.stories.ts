@@ -6,7 +6,7 @@ interface SegmentedControlArgs {
 }
 
 const meta: Meta<SegmentedControlArgs> = {
-  title: 'Components/SegmentedControl',
+  title: 'Components/Segmented Control',
   args: {
     options: ['Day', 'Week', 'Month'],
     selected: 'Week',

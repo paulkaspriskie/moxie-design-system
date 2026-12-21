@@ -28,7 +28,13 @@ const rows = [
 const meta = {
   title: 'Components/Table',
   component: Table,
-  subcomponents: { TableHead, TableBody, TableRow, TableHeader, TableCell },
+  subcomponents: {
+    'Table Head': TableHead,
+    'Table Body': TableBody,
+    'Table Row': TableRow,
+    'Table Header': TableHeader,
+    'Table Cell': TableCell,
+  },
   args: {
     caption: 'Watchlist',
     striped: false,

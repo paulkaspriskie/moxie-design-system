@@ -29,11 +29,11 @@ const meta: Meta<TableArgs> = {
   title: 'Components/Table',
   component: 'mds-table',
   subcomponents: {
-    TableHead: 'mds-table-head',
-    TableBody: 'mds-table-body',
-    TableRow: 'mds-table-row',
-    TableHeader: 'mds-table-header',
-    TableCell: 'mds-table-cell',
+    'Table Head': 'mds-table-head',
+    'Table Body': 'mds-table-body',
+    'Table Row': 'mds-table-row',
+    'Table Header': 'mds-table-header',
+    'Table Cell': 'mds-table-cell',
   },
   args: {
     caption: 'Watchlist',

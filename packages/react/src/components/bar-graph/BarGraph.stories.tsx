@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { BarGraph } from './BarGraph';
 
 const meta = {
-  title: 'Components/BarGraph',
+  title: 'Components/Bar Graph',
   component: BarGraph,
   args: {
     labels: ['Q1', 'Q2', 'Q3', 'Q4'],

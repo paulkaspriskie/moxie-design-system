@@ -11,7 +11,7 @@ interface BarGraphArgs {
 }
 
 const meta: Meta<BarGraphArgs> = {
-  title: 'Components/BarGraph',
+  title: 'Components/Bar Graph',
   component: 'mds-bar-graph',
   args: {
     labels: ['Q1', 'Q2', 'Q3', 'Q4'],
