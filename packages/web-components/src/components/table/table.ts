@@ -34,6 +34,13 @@ export class MdsTable extends LitElement {
   /** Shade every other body row. */
   @property({ type: Boolean, reflect: true }) striped = false;
 
+  /**
+   * Keep the first column in place while the other columns scroll sideways,
+   * so row labels stay visible on narrow screens.
+   */
+  @property({ type: Boolean, reflect: true, attribute: 'sticky-first-column' })
+  stickyFirstColumn = false;
+
   // Re-render when rows or cells are added, removed or edited.
   private contentObserver = new MutationObserver(() => this.requestUpdate());
 
@@ -105,7 +112,11 @@ export class MdsTable extends LitElement {
     const headRows = this.renderRows('head');
 
     return html`
-      <div class="mds-table ${this.striped ? 'mds-table--striped' : ''}">
+      <div
+        class="mds-table ${this.striped ? 'mds-table--striped' : ''} ${
+          this.stickyFirstColumn ? 'mds-table--sticky-first-column' : ''
+        }"
+      >
         <table class="mds-table__table">
           ${
             this.caption

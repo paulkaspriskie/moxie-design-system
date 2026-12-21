@@ -23,6 +23,11 @@ export interface TableProps extends Omit<
   caption?: ReactNode;
   /** Shade every other body row. */
   striped?: boolean;
+  /**
+   * Keep the first column in place while the other columns scroll sideways,
+   * so row labels stay visible on narrow screens.
+   */
+  stickyFirstColumn?: boolean;
   /** Class for the scrolling wrapper around the table. */
   className?: string;
   children: ReactNode;
@@ -37,6 +42,7 @@ export interface TableProps extends Omit<
 export function Table({
   caption,
   striped = false,
+  stickyFirstColumn = false,
   className,
   children,
   ...rest
@@ -46,6 +52,7 @@ export function Table({
       className={classNames(
         'mds-table',
         striped && 'mds-table--striped',
+        stickyFirstColumn && 'mds-table--sticky-first-column',
         className
       )}
     >

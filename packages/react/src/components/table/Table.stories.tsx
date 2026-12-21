@@ -32,6 +32,7 @@ const meta = {
   args: {
     caption: 'Watchlist',
     striped: false,
+    stickyFirstColumn: false,
     children: [
       <TableHead key="head">
         <TableRow>
@@ -66,4 +67,16 @@ export const Default: Story = {};
 
 export const Striped: Story = {
   args: { striped: true },
+};
+
+// Narrow enough that the columns scroll sideways under the sticky first one.
+export const StickyFirstColumn: Story = {
+  args: { stickyFirstColumn: true, striped: true },
+  decorators: [
+    (Story) => (
+      <div style={{ maxWidth: 280 }}>
+        <Story />
+      </div>
+    ),
+  ],
 };

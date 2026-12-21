@@ -3,6 +3,7 @@ import type { Meta, StoryObj } from '@storybook/html-vite';
 interface TableArgs {
   caption: string;
   striped: boolean;
+  stickyFirstColumn: boolean;
 }
 
 const rows = [
@@ -17,9 +18,10 @@ const meta: Meta<TableArgs> = {
   args: {
     caption: 'Watchlist',
     striped: false,
+    stickyFirstColumn: false,
   },
-  render: ({ caption, striped }) => `
-    <div class="mds-table${striped ? ' mds-table--striped' : ''}">
+  render: ({ caption, striped, stickyFirstColumn }) => `
+    <div class="mds-table${striped ? ' mds-table--striped' : ''}${stickyFirstColumn ? ' mds-table--sticky-first-column' : ''}">
       <table class="mds-table__table">
         <caption class="mds-table__caption">${caption}</caption>
         <thead class="mds-table__head">
@@ -55,4 +57,10 @@ export const Default: Story = {};
 
 export const Striped: Story = {
   args: { striped: true },
+};
+
+// Narrow enough that the columns scroll sideways under the sticky first one.
+export const StickyFirstColumn: Story = {
+  args: { stickyFirstColumn: true, striped: true },
+  decorators: [(story) => `<div style="max-width: 280px">${story()}</div>`],
 };

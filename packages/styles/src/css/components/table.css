@@ -67,4 +67,31 @@
     /* Color */
     background: var(--mds-color-surface-subtle);
   }
+
+  /*
+   * Keeps the first column in place while the rest scroll sideways. Sticky
+   * cells need an opaque background, matching their row, so scrolled cells
+   * don't show through them.
+   */
+  &--sticky-first-column &__row > :first-child {
+    /* Positioning */
+    position: sticky;
+    z-index: 1;
+    inset-inline-start: 0;
+
+    /* Color */
+    background: var(--mds-color-surface);
+
+    /* Separates the fixed column from the cells scrolling beneath it. */
+    box-shadow: inset -1px 0 0 var(--mds-color-border);
+  }
+
+  &--sticky-first-column &__head &__row > :first-child,
+  &--sticky-first-column&--striped
+    &__body
+    &__row:nth-child(even)
+    > :first-child {
+    /* Color */
+    background: var(--mds-color-surface-subtle);
+  }
 }

@@ -5,6 +5,7 @@ import './table';
 interface TableArgs {
   caption: string;
   striped: boolean;
+  stickyFirstColumn: boolean;
 }
 
 const rows = [
@@ -37,9 +38,14 @@ const meta: Meta<TableArgs> = {
   args: {
     caption: 'Watchlist',
     striped: false,
+    stickyFirstColumn: false,
   },
-  render: ({ caption, striped }) => html`
-    <mds-table caption=${caption} ?striped=${striped}>
+  render: ({ caption, striped, stickyFirstColumn }) => html`
+    <mds-table
+      caption=${caption}
+      ?striped=${striped}
+      ?sticky-first-column=${stickyFirstColumn}
+    >
       <mds-table-head>
         <mds-table-row>
           <mds-table-header>Symbol</mds-table-header>
@@ -72,4 +78,10 @@ export const Default: Story = {};
 
 export const Striped: Story = {
   args: { striped: true },
+};
+
+// Narrow enough that the columns scroll sideways under the sticky first one.
+export const StickyFirstColumn: Story = {
+  args: { stickyFirstColumn: true, striped: true },
+  decorators: [(story) => html`<div style="max-width: 280px">${story()}</div>`],
 };
