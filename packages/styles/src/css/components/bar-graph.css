@@ -1,4 +1,7 @@
 .mds-bar-graph {
+  /* Positioning */
+  position: relative;
+
   /* Display & Box Model */
   display: block;
   width: 100%;
@@ -10,6 +13,25 @@
     overflow: visible;
     width: 100%;
     height: auto;
+
+    /* Text */
+    -webkit-user-select: none;
+    user-select: none;
+
+    /* other */
+    /* Stops iOS showing its link and image menu on a long press. */
+    -webkit-touch-callout: none;
+  }
+
+  /* A group's band; shaded while its tooltip is showing. */
+  &__group-area {
+    /* Color */
+    fill: transparent;
+  }
+
+  &__group--active &__group-area {
+    /* Color */
+    fill: var(--mds-color-surface-subtle);
   }
 
   &--horizontal svg {
@@ -52,10 +74,91 @@
     font-size: 0.875rem;
   }
 
-  &__legend-color {
+  &__legend-color,
+  &__tooltip-color {
     /* Display & Box Model */
     width: 0.625rem;
     height: 0.625rem;
     border-radius: var(--mds-radius-sm);
+  }
+
+  /*
+   * Follows the pointer: to its right, or to its left on the right half of
+   * the graph (--end), and raised higher for touch so a finger doesn't hide
+   * it (--touch).
+   */
+  &__tooltip {
+    --mds-bar-graph-tooltip-x: 12px;
+    --mds-bar-graph-tooltip-y: calc(-100% - 12px);
+
+    /* Positioning */
+    position: absolute;
+    z-index: 2;
+    translate: var(--mds-bar-graph-tooltip-x) var(--mds-bar-graph-tooltip-y);
+
+    /* Display & Box Model */
+    box-sizing: border-box;
+    min-width: 8rem;
+    border: 1px solid var(--mds-color-border);
+    border-radius: var(--mds-radius-md);
+    padding: var(--mds-space-2) var(--mds-space-3);
+
+    /* Color */
+    background: var(--mds-color-surface);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+    color: var(--mds-color-text-primary);
+
+    /* Text */
+    font-family: var(--mds-font-family);
+    font-size: var(--mds-font-size-sm);
+    line-height: 1.5;
+    white-space: nowrap;
+
+    /* other */
+    pointer-events: none;
+  }
+
+  &__tooltip--end {
+    --mds-bar-graph-tooltip-x: calc(-100% - 12px);
+  }
+
+  &__tooltip--touch {
+    --mds-bar-graph-tooltip-y: calc(-100% - 48px);
+  }
+
+  &__tooltip-title {
+    /* Display & Box Model */
+    margin-bottom: 0.25rem;
+
+    /* Text */
+    font-weight: 600;
+  }
+
+  &__tooltip-list {
+    /* Display & Box Model */
+    display: grid;
+    gap: 0.125rem;
+    margin: 0;
+    padding: 0;
+
+    /* other */
+    list-style: none;
+  }
+
+  &__tooltip-item {
+    /* Display & Box Model */
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+  }
+
+  &__tooltip-value {
+    /* Display & Box Model */
+    margin-inline-start: auto;
+    padding-inline-start: var(--mds-space-3);
+
+    /* Text */
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
   }
 }

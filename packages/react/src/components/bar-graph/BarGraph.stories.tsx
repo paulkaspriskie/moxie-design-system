@@ -38,3 +38,30 @@ export const NegativeValues: Story = {
     ],
   },
 };
+
+const compactCurrency = new Intl.NumberFormat('en-US', {
+  style: 'currency',
+  currency: 'USD',
+  notation: 'compact',
+  maximumFractionDigits: 2,
+});
+
+/** Hover a quarter, or press and hold it on a touch screen. */
+export const FormattedValues: Story = {
+  args: {
+    labels: ['Q1 ’26', 'Q2 ’26', 'Q3 ’26', 'Q4 ’26'],
+    datasets: [
+      {
+        label: 'Revenue',
+        color: '#0f62fe',
+        values: [143_756e6, 111_184e6, 109_417e6, 114_477e6],
+      },
+      {
+        label: 'Net Income',
+        color: '#24a148',
+        values: [42_097e6, 29_578e6, 29_789e6, 30_711e6],
+      },
+    ],
+    formatValue: (value) => compactCurrency.format(value),
+  },
+};

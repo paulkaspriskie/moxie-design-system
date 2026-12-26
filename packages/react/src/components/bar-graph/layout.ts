@@ -33,13 +33,20 @@ export interface BarGraphBar {
   width: number;
   height: number;
   color: string;
-  /** Tooltip and accessible name, such as "Revenue, Q1: 120". */
-  title: string;
+}
+
+export interface BarGraphRect {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
 }
 
 export interface BarGraphGroup {
   key: string;
   bars: BarGraphBar[];
+  /** The group's whole band, label included; hovering it shows the tooltip. */
+  area: BarGraphRect;
   label: {
     text: string;
     x: number;
@@ -122,7 +129,6 @@ export function getBarGraphLayout({
       const common = {
         key: `${dataset.label}-${datasetIndex}`,
         color: dataset.color,
-        title: `${dataset.label}, ${label}: ${value}`,
       };
 
       return vertical
@@ -145,6 +151,9 @@ export function getBarGraphLayout({
     return {
       key: `${label}-${labelIndex}`,
       bars,
+      area: vertical
+        ? { x: groupStart, y: 0, width: groupWidth, height }
+        : { x: 0, y: groupStart, width, height: groupWidth },
       label: vertical
         ? {
             text: label,
