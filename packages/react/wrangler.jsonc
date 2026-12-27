@@ -1,0 +1,13 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "moxie-react-storybook",
+  "compatibility_date": "2026-12-01",
+  // Static files only: there is no Worker script.
+  "assets": {
+    "directory": "../../dist/storybooks/moxie-react",
+  },
+  // Cloudflare creates the DNS record and certificate on deploy.
+  "routes": [
+    { "pattern": "react.moxiedesignsystem.com", "custom_domain": true },
+  ],
+}

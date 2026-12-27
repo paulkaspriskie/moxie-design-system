@@ -6,3 +6,4 @@ npm-debug.log
 
 dist
 .rollup.cache
+.wrangler
