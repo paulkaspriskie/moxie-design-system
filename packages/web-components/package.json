@@ -18,8 +18,7 @@
   "scripts": {
     "build": "tsdown",
     "storybook": "storybook dev -p 6008",
-    "storybook:build": "storybook build -o ../../dist/storybooks/moxie-web-components",
-    "storybook:deploy": "npm run storybook:build && wrangler deploy"
+    "storybook:build": "storybook build -o ../../dist/storybooks/moxie-web-components"
   },
   "author": "Paul Kaspriskie",
   "license": "MIT",
