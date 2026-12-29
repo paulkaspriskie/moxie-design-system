@@ -42,6 +42,7 @@ module.exports = defineConfig([
   // Build scripts, tooling config and shared utilities run in Node.
   {
     files: [
+      'bin/node/**/*.mjs',
       'config/**/*.{js,ts}',
       'utilities/**/*.js',
       'packages/*/bin/**/*.js',

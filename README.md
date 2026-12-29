@@ -2,10 +2,10 @@
 
 ## Packages
 
-| Package name                                             | NPM Registry                                                       | Storybook                                    |
-| :------------------------------------------------------- | :--------------------------------------------------------- | :------------------------------------------- |
-| [@moxie-design/styles](packages/styles/)                 | https://www.npmjs.com/package/@moxie-design/styles         | -                                            |
-| [@moxie-design/react](packages/react/)                   | https://www.npmjs.com/package/@moxie-design/react          | https://react.moxiedesignsystem.com          |
+| Package name | NPM Registry | Storybook |
+| --- | --- | --- |
+| [@moxie-design/styles](packages/styles/) | https://www.npmjs.com/package/@moxie-design/styles | - |
+| [@moxie-design/react](packages/react/) | https://www.npmjs.com/package/@moxie-design/react | https://react.moxiedesignsystem.com |
 | [@moxie-design/web-components](packages/web-components/) | https://www.npmjs.com/package/@moxie-design/web-components | https://web-components.moxiedesignsystem.com |
 
 <br/>

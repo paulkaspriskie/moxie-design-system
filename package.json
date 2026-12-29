@@ -8,6 +8,7 @@
     "build:all": "npm run build -w @moxie-design/styles -w @moxie-design/react -w @moxie-design/web-components --if-present",
     "build:react": "npm run build -w @moxie-design/react",
     "build:web-components": "npm run build -w @moxie-design/web-components",
+    "bump": "node bin/node/bump-version.mjs",
     "deploy:react": "npm run storybook:build -w @moxie-design/react && wrangler deploy --config deploy/react/wrangler.jsonc",
     "deploy:web-components": "npm run storybook:build -w @moxie-design/web-components && wrangler deploy --config deploy/web-components/wrangler.jsonc",
     "format": "prettier --config config/prettier/prettier.config.js --ignore-path config/prettier/.prettierignore --write .",
