@@ -39,6 +39,12 @@
     min-height: 200px;
   }
 
+  /* Labels sit flush left here, where the border would run through them. */
+  &--horizontal &__border {
+    /* Display & Box Model */
+    display: none;
+  }
+
   &__baseline,
   &__border {
     /* Color */
