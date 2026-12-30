@@ -1,6 +1,6 @@
 {
   "name": "@moxie-design/web-components",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -28,7 +28,7 @@
     "directory": "packages/web-components"
   },
   "dependencies": {
-    "@moxie-design/styles": "^0.0.9",
+    "@moxie-design/styles": "^0.0.10",
     "lit": "^3.3.3"
   },
   "devDependencies": {

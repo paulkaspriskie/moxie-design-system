@@ -41,3 +41,8 @@ export type {
   TableProps,
   TableRowProps,
 } from './components/table/Table';
+export { Tooltip } from './components/tooltip/Tooltip';
+export type {
+  TooltipPlacement,
+  TooltipProps,
+} from './components/tooltip/Tooltip';
