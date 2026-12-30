@@ -18,3 +18,5 @@ export {
   MdsTableRow,
 } from './components/table/table-parts';
 export type { TableAlign } from './components/table/table-parts';
+export { MdsTooltip } from './components/tooltip/tooltip';
+export type { TooltipPlacement } from './components/tooltip/tooltip';

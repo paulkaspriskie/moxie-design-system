@@ -1,4 +1,4 @@
-import { LitElement, css, html, unsafeCSS } from 'lit';
+import { LitElement, css, html, nothing, unsafeCSS } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
 import { classMap } from 'lit/directives/class-map.js';
 import buttonStyles from '@moxie-design/styles/components/button.css.js';
@@ -24,6 +24,10 @@ export class MdsButton extends LitElement {
 
   @property({ type: Boolean, reflect: true }) disabled = false;
 
+  /** Passed on to the inner button; mds-tooltip sets it. */
+  @property({ attribute: 'aria-description' })
+  override ariaDescription: string | null = null;
+
   override render() {
     const classes = {
       'mds-button': true,
@@ -35,6 +39,7 @@ export class MdsButton extends LitElement {
         type="button"
         class=${classMap(classes)}
         ?disabled=${this.disabled}
+        aria-description=${this.ariaDescription ?? nothing}
       >
         <slot></slot>
       </button>
