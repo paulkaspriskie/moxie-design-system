@@ -28,6 +28,11 @@
   },
   "author": "Paul Kaspriskie",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulkaspriskie/moxie-design-system.git",
+    "directory": "packages/react"
+  },
   "peerDependencies": {
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
