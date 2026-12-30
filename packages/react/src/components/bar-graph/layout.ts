@@ -19,6 +19,9 @@ export const BAR_GRAPH_WIDTH = 800;
 /** Rendered label size in pixels, kept constant however the SVG scales. */
 const LABEL_FONT_SIZE = 14;
 
+/** Approximate average character width, as a fraction of the font size. */
+const LABEL_CHARACTER_WIDTH = 0.6;
+
 export interface BarGraphLine {
   x1: number;
   y1: number;
@@ -51,7 +54,7 @@ export interface BarGraphGroup {
     text: string;
     x: number;
     y: number;
-    anchor: 'middle' | 'end';
+    anchor: 'middle' | 'start';
     baseline: 'auto' | 'middle';
   };
 }
@@ -93,11 +96,19 @@ export function getBarGraphLayout({
   // Compensate for SVG scaling so labels render at a constant size.
   const fontSize = LABEL_FONT_SIZE / scale;
 
+  // Horizontal labels start at the left edge, so leave room for the longest
+  // one before the bars, up to half the graph.
+  const longestLabel = Math.max(0, ...labels.map((label) => label.length));
+  const labelGutter = Math.min(
+    width / 2,
+    Math.max(31, longestLabel * LABEL_CHARACTER_WIDTH * fontSize + 5 / scale)
+  );
+
   const padding = {
     top: 20,
     right: 0,
     bottom: vertical ? 40 / scale : 40,
-    left: vertical ? 0 : 100,
+    left: vertical ? 0 : labelGutter,
   };
 
   const chartWidth = width - padding.left - padding.right;
@@ -164,13 +175,20 @@ export function getBarGraphLayout({
           }
         : {
             text: label,
-            x: padding.left - 10,
+            x: 0,
             y: groupStart + groupWidth / 2,
-            anchor: 'end',
+            anchor: 'start',
             baseline: 'middle',
           },
     };
   });
+
+  // The horizontal baseline spans 90% of the height, centered on the bars.
+  const baselineLength = height * 0.9;
+  const baselineStart = Math.max(
+    0,
+    padding.top + (chartHeight - baselineLength) / 2
+  );
 
   return {
     width,
@@ -178,7 +196,12 @@ export function getBarGraphLayout({
     fontSize,
     baseline: vertical
       ? { x1: padding.left, y1: zeroY, x2: width - padding.right, y2: zeroY }
-      : { x1: zeroX, y1: 0, x2: zeroX, y2: height },
+      : {
+          x1: zeroX,
+          y1: baselineStart,
+          x2: zeroX,
+          y2: baselineStart + baselineLength,
+        },
     border: { x1: 0, y1: padding.top, x2: 0, y2: height - padding.bottom },
     groups,
   };
