@@ -1,6 +1,6 @@
 {
   "name": "@moxie-design/styles",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "type": "module",
   "style": "./dist/index.css",
   "exports": {
