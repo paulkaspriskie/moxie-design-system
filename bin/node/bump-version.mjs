@@ -5,6 +5,10 @@
  *
  *  Packages that depend on @moxie-design/styles are pointed at its new version,
  *  then `npm install` brings package-lock.json and node_modules in line.
+ *
+ *  From 0.1.0 on, it also adds the new version's section to CHANGELOG.md, built
+ *  from the commits since the last v* tag. 0.0.x versions are test releases and
+ *  get no release notes.
  */
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -31,6 +35,29 @@ const nextVersion = (version, release) => {
   if (release === 'major') return `${major + 1}.0.0`;
   if (release === 'minor') return `${major}.${minor + 1}.0`;
   return `${major}.${minor}.${patch + 1}`;
+};
+
+/**
+ * Adds a version's release notes to the top of CHANGELOG.md.
+ * @param {string} version the version being released.
+ */
+const updateChangelog = (version) => {
+  execFileSync(
+    'npx',
+    [
+      '--no',
+      '--',
+      'git-cliff',
+      '--config',
+      'config/git-cliff/cliff.toml',
+      '--unreleased',
+      '--tag',
+      `v${version}`,
+      '--prepend',
+      'CHANGELOG.md',
+    ],
+    { cwd: rootDir, stdio: 'inherit' }
+  );
 };
 
 const release = process.argv[2];
@@ -62,6 +89,13 @@ try {
     if (json.dependencies?.[STYLES]) {
       json.dependencies[STYLES] = `^${styles.json.version}`;
     }
+  }
+
+  if (styles.json.version.startsWith('0.0.')) {
+    console.log('Skipping CHANGELOG.md: 0.0.x is a test release.');
+  } else {
+    console.log('Updating CHANGELOG.md...');
+    updateChangelog(styles.json.version);
   }
 
   for (const { file, json } of packages) {
