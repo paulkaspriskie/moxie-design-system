@@ -12,6 +12,7 @@ const config: UserConfig = {
   deps: {
     neverBundle: [
       'lit',
+      'lit-html',
       'lit/decorators.js',
       'lit/directive.js',
       'lit/directives/class-map.js',
