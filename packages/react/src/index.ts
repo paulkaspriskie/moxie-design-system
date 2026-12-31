@@ -46,3 +46,5 @@ export type {
   TooltipPlacement,
   TooltipProps,
 } from './components/tooltip/Tooltip';
+export { Badge } from './components/badge/Badge';
+export type { BadgeProps, BadgeVariant } from './components/badge/Badge';

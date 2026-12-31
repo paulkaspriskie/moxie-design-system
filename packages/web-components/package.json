@@ -29,7 +29,8 @@
   },
   "dependencies": {
     "@moxie-design/styles": "^0.0.10",
-    "lit": "^3.3.3"
+    "lit": "^3.3.3",
+    "lit-html": "^3.3.3"
   },
   "devDependencies": {
     "@storybook/web-components": "^11.0.5",
