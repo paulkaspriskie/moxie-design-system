@@ -1,0 +1,42 @@
+/* A short label for a status, category or count. */
+.mds-badge {
+  /* Display & Box Model */
+  display: inline-block;
+  box-sizing: border-box;
+  /* Invisible, except in high contrast mode, which removes backgrounds. */
+  border: 1px solid transparent;
+  border-radius: var(--mds-radius-full);
+  padding: 0 var(--mds-space-2);
+
+  /* Color */
+  background: var(--mds-color-surface-subtle);
+  color: var(--mds-color-text-primary);
+
+  /* Text */
+  font-family: var(--mds-font-family);
+  font-size: var(--mds-font-size-sm);
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  white-space: nowrap;
+
+  &--primary {
+    background: var(--mds-color-primary-subtle);
+    color: var(--mds-color-primary-hover);
+  }
+
+  &--success {
+    background: var(--mds-color-success-subtle);
+    color: var(--mds-color-success);
+  }
+
+  &--warning {
+    background: var(--mds-color-warning-subtle);
+    color: var(--mds-color-warning);
+  }
+
+  &--danger {
+    background: var(--mds-color-danger-subtle);
+    color: var(--mds-color-danger);
+  }
+}

@@ -17,6 +17,15 @@
   --mds-color-text-primary: #334155;
   --mds-color-text-secondary: #6f6f6f;
 
+  /* Status: each text color is readable on its subtle background */
+  --mds-color-primary-subtle: #edf5ff;
+  --mds-color-success: #0e6027;
+  --mds-color-success-subtle: #defbe6;
+  --mds-color-warning: #684e00;
+  --mds-color-warning-subtle: #fcf4d6;
+  --mds-color-danger: #a2191f;
+  --mds-color-danger-subtle: #fff1f1;
+
   /* Spacing */
   --mds-space-2: 0.5rem;
   --mds-space-3: 0.75rem;
