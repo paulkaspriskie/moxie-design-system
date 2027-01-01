@@ -22,3 +22,4 @@ export { MdsTooltip } from './components/tooltip/tooltip';
 export type { TooltipPlacement } from './components/tooltip/tooltip';
 export { MdsBadge } from './components/badge/badge';
 export type { BadgeVariant } from './components/badge/badge';
+export { MdsCard } from './components/card/card';

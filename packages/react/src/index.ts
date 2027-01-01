@@ -48,3 +48,5 @@ export type {
 } from './components/tooltip/Tooltip';
 export { Badge } from './components/badge/Badge';
 export type { BadgeProps, BadgeVariant } from './components/badge/Badge';
+export { Card } from './components/card/Card';
+export type { CardProps } from './components/card/Card';
