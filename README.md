@@ -23,8 +23,7 @@ Moxie is an open-source design system for building products and experiences. Thi
 ├── config
 ├── deploy
 ├── docs
-├── packages
-└── utilities
+└── packages
 ```
 
 | Directory | Description                                                                 |
