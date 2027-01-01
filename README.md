@@ -1,4 +1,5 @@
 # Moxie Design System
+Moxie is an open-source design system for products and experiences.
 
 ## Packages
 
@@ -14,14 +15,15 @@
 
 <br/>
 
-## File Structure Overview
+## Monorepo File Structure Overview
 
 ```
 .
+├── bin
 ├── config
+├── deploy
 ├── docs
 ├── packages
-├── tools
 └── utilities
 ```
 
@@ -29,9 +31,9 @@
 | :-------- | :-------------------------------------------------------------------------- |
 | bin/      | Executable files not tied to a specific package/library.                    |
 | config/   | shared configuration used across all packages and libraries.                |
-| docs/     | Centralized project documentation.                                          |
+| deploy/   | Cloudflare deployment configuration for Storybook sites.                |
+| docs/     | Centralized project documentation and guidelines.                                          |
 | packages/ | All libraries that are published, versioned or to be consumed as a package. |
-| tools/    | Scripts that manage, build or maintain the project itself.                  |
 
 <br/>
 
@@ -39,10 +41,17 @@
 
 <br/>
 
-## Project Documentation
-
-### Guidelines
+## Project Guidelines
 
 - [CSS Guidelines](docs/guidelines/css-guidelines.md)
 - [Git Guidelines](docs/guidelines/git-guidelines.md)
 - [Javascript Guidelines](docs/guidelines/javascript-guidelines.md)
+
+<br/>
+
+---
+
+<br/>
+
+## License
+Licensed under [MIT License](./LICENSE)
