@@ -1,5 +1,5 @@
 # Moxie Design System
-Moxie is an open-source design system for products and experiences.
+Moxie is an open-source design system for building products and experiences. This monorepo contains its React and web component libraries, along with supporting styles, icons and tooling.
 
 ## Packages
 
