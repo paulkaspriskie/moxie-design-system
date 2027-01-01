@@ -6,7 +6,7 @@ Moxie is an open-source design system for building products and experiences. Thi
 ## Packages
 
 | Package name | Version | Description | Links |
-| --- | --- | --- | --- |
+| :-- | :-- | :-- | :-- |
 | [@moxie-design/styles](packages/styles/) | [![npm version](https://img.shields.io/npm/v/@moxie-design/styles)](https://www.npmjs.com/package/@moxie-design/styles) | Design tokens, base styles and component CSS. | - |
 | [@moxie-design/react](packages/react/) | [![npm version](https://img.shields.io/npm/v/@moxie-design/react)](https://www.npmjs.com/package/@moxie-design/react) | React components for the Moxie Design System. | [Storybook](https://react.moxiedesignsystem.com) |
 | [@moxie-design/web-components](packages/web-components/) | [![npm version](https://img.shields.io/npm/v/@moxie-design/web-components)](https://www.npmjs.com/package/@moxie-design/web-components) | Web components for the Moxie Design System. | [Storybook](https://web-components.moxiedesignsystem.com) |
@@ -25,7 +25,7 @@ Moxie is an open-source design system for building products and experiences. Thi
 ```
 
 | Directory | Description |
-| --- | --- |
+| :-- | :-- |
 | bin/ | Executable files not tied to a specific package/library. |
 | config/ | shared configuration used across all packages and libraries. |
 | deploy/ | Cloudflare deployment configuration for Storybook sites. |
@@ -37,7 +37,7 @@ Moxie is an open-source design system for building products and experiences. Thi
 ## Project Guidelines
 
 | Guideline | Description |
-| --- | --- |
+| :-- | :-- |
 | [CSS Guidelines](docs/guidelines/css-guidelines.md) | Formatting rules, property ordering, naming conventions and nesting. |
 | [Git Guidelines](docs/guidelines/git-guidelines.md) | Commit message format, release notes and the release process. |
 | [Javascript Guidelines](docs/guidelines/javascript-guidelines.md) | JSDoc comment blocks for files and functions. |
