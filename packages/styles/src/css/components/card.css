@@ -1,0 +1,18 @@
+/* A bordered container that groups related content. */
+.mds-card {
+  /* Display & Box Model */
+  box-sizing: border-box;
+  border: 1px solid var(--mds-color-border);
+  border-radius: var(--mds-radius-md);
+  padding: var(--mds-space-4);
+
+  /* Color */
+  background: var(--mds-color-surface);
+  color: var(--mds-color-text-primary);
+
+  /* Text */
+  font-family: var(--mds-font-family);
+  font-size: var(--mds-font-size-md);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}

@@ -39,12 +39,11 @@ module.exports = defineConfig([
     },
   },
 
-  // Build scripts, tooling config and shared utilities run in Node.
+  // Build scripts and tooling config run in Node.
   {
     files: [
       'bin/node/**/*.mjs',
       'config/**/*.{js,ts}',
-      'utilities/**/*.js',
       'packages/*/bin/**/*.js',
       'packages/*/postcss.config.js',
       'packages/*/.storybook/**/*.ts',
@@ -57,7 +56,7 @@ module.exports = defineConfig([
 
   // These files are CommonJS (no "type": "module" in their package.json).
   {
-    files: ['config/**/*.js', 'utilities/**/*.js'],
+    files: ['config/**/*.js'],
     languageOptions: {
       sourceType: 'commonjs',
     },

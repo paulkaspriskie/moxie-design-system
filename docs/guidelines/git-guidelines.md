@@ -9,7 +9,7 @@ Moxie Design uses [conventional commits](https://www.conventionalcommits.org/en/
 ### Commit Types
 
 | Commit Type | Title                    | Description                                                                                                 |
-| ----------- | ------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| :---------- | :----------------------- | :---------------------------------------------------------------------------------------------------------- |
 | `feat`      | Features                 | A new feature                                                                                               |
 | `fix`       | Bug Fixes                | A bug Fix                                                                                                   |
 | `docs`      | Documentation            | Documentation only changes                                                                                  |
