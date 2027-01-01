@@ -2,11 +2,11 @@
 
 ## Packages
 
-| Package name | NPM Registry | Storybook |
-| --- | --- | --- |
-| [@moxie-design/styles](packages/styles/) | https://www.npmjs.com/package/@moxie-design/styles | - |
-| [@moxie-design/react](packages/react/) | https://www.npmjs.com/package/@moxie-design/react | https://react.moxiedesignsystem.com |
-| [@moxie-design/web-components](packages/web-components/) | https://www.npmjs.com/package/@moxie-design/web-components | https://web-components.moxiedesignsystem.com |
+| Package name | Version | Description | Links |
+| --- | --- | --- | --- |
+| [@moxie-design/styles](packages/styles/) | [![npm version](https://img.shields.io/npm/v/@moxie-design/styles)](https://www.npmjs.com/package/@moxie-design/styles) | Design tokens, base styles and component CSS. | - |
+| [@moxie-design/react](packages/react/) | [![npm version](https://img.shields.io/npm/v/@moxie-design/react)](https://www.npmjs.com/package/@moxie-design/react) | React components for the Moxie Design System. | [Storybook](https://react.moxiedesignsystem.com) |
+| [@moxie-design/web-components](packages/web-components/) | [![npm version](https://img.shields.io/npm/v/@moxie-design/web-components)](https://www.npmjs.com/package/@moxie-design/web-components) | Web components for the Moxie Design System. | [Storybook](https://web-components.moxiedesignsystem.com) |
 
 <br/>
 
