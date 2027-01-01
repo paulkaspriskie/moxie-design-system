@@ -1,10 +1,12 @@
 {
   "extends": "../../config/typescript/tsconfig.base.json",
   "compilerOptions": {
+    "composite": false,
     "jsx": "preserve",
     "experimentalDecorators": true,
     "useDefineForClassFields": false,
-    "importHelpers": false
+    "importHelpers": false,
+    "noEmit": true
   },
   "include": [
     "tsdown.config.ts",
